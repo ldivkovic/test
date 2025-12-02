@@ -1,0 +1,19 @@
+{
+    "name": "ldivkovic/test",
+    "description": "test",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ldivkovic\\Test\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luka Divkovic",
+            "email": "ldivkovic@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}

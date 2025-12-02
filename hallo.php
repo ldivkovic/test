@@ -2,9 +2,9 @@
 
 data_default_timezone_set('Europe/Vienna');
 
-$time = date(H);
+$date = date(H);
 
-if($time<12){
+if($date<12){
     return "Guten Morgen";
 }
 else {
